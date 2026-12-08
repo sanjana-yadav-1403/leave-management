@@ -1,0 +1,10 @@
+{
+  "appId": "com.leavemanager",
+  "appName": "LeaveManager",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true,
+    "allowNavigation": ["*"],
+    "androidScheme": "http"
+  }
+}
